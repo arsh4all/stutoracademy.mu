@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subscriptions & Pricing — StutorAcademy.mu</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .payment-option {
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 0.75rem;
+      background: var(--bg-card);
+    }
+    .payment-option:hover { border-color: var(--primary); }
+    .payment-option.selected { border-color: var(--primary); background: rgba(216,27,138,0.04); }
+    .payment-option .pay-icon { font-size: 1.8rem; }
+    .payment-option .pay-title { font-weight: 700; font-size: 0.95rem; }
+    .payment-option .pay-desc { font-size: 0.8rem; color: var(--text-muted); }
+    .payment-option .radio {
+      width: 20px; height: 20px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      margin-left: auto;
+      display: flex; align-items: center; justify-content: center;
+      transition: all 0.2s;
+    }
+    .payment-option.selected .radio { border-color: var(--primary); background: var(--primary); }
+    .payment-option.selected .radio::after { content: ''; width: 8px; height: 8px; border-radius: 50%; background: white; display: block; }
+    .payment-detail {
+      display: none;
+      background: var(--bg-secondary);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      margin-top: 0.5rem;
+      font-size: 0.88rem;
+      border: 1px solid var(--border);
+    }
+    .payment-detail h4 { margin-bottom: 0.75rem; font-size: 0.95rem; }
+    .payment-detail p { color: var(--text-secondary); margin-bottom: 0.5rem; }
+    .detail-row { display: flex; justify-content: space-between; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+    .detail-row:last-child { border-bottom: none; }
+    .detail-key { color: var(--text-muted); font-size: 0.82rem; }
+    .detail-val { font-weight: 600; font-size: 0.82rem; }
+    .grade-selector { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2rem; }
+    .grade-btn {
+      padding: 0.6rem 1.4rem;
+      border-radius: 50px;
+      border: 2px solid var(--border);
+      background: var(--bg-card);
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      transition: all 0.2s;
+      font-family: inherit;
+    }
+    .grade-btn.active, .grade-btn:hover { border-color: var(--primary); background: var(--primary); color: white; }
+    .plan-highlight {
+      background: linear-gradient(135deg, rgba(216,27,138,0.05), rgba(26,35,126,0.05));
+      border: 2px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 0.6rem 1rem;
+      margin-bottom: 1rem;
+      font-size: 0.82rem;
+      color: var(--primary);
+      font-weight: 600;
+      text-align: center;
+    }
+    .faq-item { border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 0.75rem; overflow: hidden; }
+    .faq-question {
+      padding: 1rem 1.25rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--bg-card);
+      transition: all 0.2s;
+    }
+    .faq-question:hover { background: var(--bg-secondary); }
+    .faq-answer { padding: 0 1.25rem; max-height: 0; overflow: hidden; transition: all 0.3s; font-size: 0.88rem; color: var(--text-secondary); }
+    .faq-answer.open { padding: 1rem 1.25rem; max-height: 200px; }
+    .faq-toggle { font-size: 1.2rem; transition: transform 0.3s; }
+    .faq-item.open .faq-toggle { transform: rotate(45deg); }
+    .comparison-table { width: 100%; border-collapse: collapse; }
+    .comparison-table th, .comparison-table td { padding: 0.875rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+    .comparison-table th { background: var(--secondary); color: white; font-weight: 700; }
+    .comparison-table th:first-child { border-radius: 8px 0 0 0; }
+    .comparison-table th:last-child { border-radius: 0 8px 0 0; }
+    .comparison-table tr:hover td { background: var(--bg-secondary); }
+    .check-yes { color: var(--accent-green); font-size: 1.1rem; }
+    .check-no { color: var(--accent-red); font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80'%3E%3Ctext x='10' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%231a237e'%3EStutor%3C/text%3E%3Ctext x='118' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%23D81B8A'%3EAcademy%3C/text%3E%3C/svg%3E" alt="StutorAcademy" />
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="subscriptions.html" class="nav-link active">Subscriptions</a>
+        <a href="announcements.html" class="nav-link">Announcements</a>
+        <a href="how-to.html" class="nav-link">How To</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle">🌙</button>
+        <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class="mobile-nav-link">🏠 Home</a>
+  <a href="courses.html" class="mobile-nav-link">📚 Courses</a>
+  <a href="subscriptions.html" class="mobile-nav-link">💳 Subscriptions</a>
+  <a href="announcements.html" class="mobile-nav-link">📢 Announcements</a>
+  <a href="how-to.html" class="mobile-nav-link">❓ How To</a>
+  <a href="about.html" class="mobile-nav-link">ℹ️ About</a>
+  <a href="contact.html" class="mobile-nav-link">📞 Contact</a>
+  <div class="mobile-menu-actions">
+    <a href="login.html" class="btn btn-outline">Sign In</a>
+    <a href="register.html" class="btn btn-primary">Get Started</a>
+  </div>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container">
+    <div class="page-header-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Subscriptions</span>
+      </div>
+      <h1>Simple, Transparent Pricing</h1>
+      <p>Choose your grade level and subscription duration. All plans include unlimited access to every subject, every session.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PRICING SECTION -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Pricing</div>
+      <h2 class="section-title">Choose Your Plan</h2>
+      <p class="section-subtitle">All prices in Mauritian Rupees (MUR). Longer plans save you more money.</p>
+    </div>
+
+    <div class="pricing-grid" style="grid-template-columns:repeat(4,1fr);">
+      <!-- Grade 8 -->
+      <div class="pricing-card" data-3months="900" data-6months="1600" data-12months="2800">
+        <div class="pricing-grade">Grade 8</div>
+        <div class="pricing-level">Foundation Level</div>
+        <div class="pricing-tabs">
+          <button class="pricing-tab active" data-duration="3months">3M</button>
+          <button class="pricing-tab" data-duration="6months">6M</button>
+          <button class="pricing-tab" data-duration="12months">12M</button>
+        </div>
+        <div class="pricing-amount">
+          <span class="pricing-currency">Rs</span>
+          <span class="pricing-price">900</span>
+          <span class="pricing-period">/ plan</span>
+        </div>
+        <div class="pricing-features">
+          <div class="pricing-feature"><span class="check">✅</span> All Grade 8 subjects</div>
+          <div class="pricing-feature"><span class="check">✅</span> Unlimited videos</div>
+          <div class="pricing-feature"><span class="check">✅</span> PDF notes</div>
+          <div class="pricing-feature"><span class="check">✅</span> Exercises + corrections</div>
+          <div class="pricing-feature"><span class="check">✅</span> Mobile & desktop</div>
+        </div>
+        <a href="register.html" class="btn btn-outline w-full" style="justify-content:center;">Subscribe</a>
+      </div>
+
+      <!-- Grade 9 -->
+      <div class="pricing-card" data-3months="950" data-6months="1700" data-12months="3000">
+        <div class="pricing-grade">Grade 9</div>
+        <div class="pricing-level">NCE Preparation</div>
+        <div class="pricing-tabs">
+          <button class="pricing-tab active" data-duration="3months">3M</button>
+          <button class="pricing-tab" data-duration="6months">6M</button>
+          <button class="pricing-tab" data-duration="12months">12M</button>
+        </div>
+        <div class="pricing-amount">
+          <span class="pricing-currency">Rs</span>
+          <span class="pricing-price">950</span>
+          <span class="pricing-period">/ plan</span>
+        </div>
+        <div class="pricing-features">
+          <div class="pricing-feature"><span class="check">✅</span> All Grade 9 subjects</div>
+          <div class="pricing-feature"><span class="check">✅</span> Unlimited videos</div>
+          <div class="pricing-feature"><span class="check">✅</span> NCE-focused content</div>
+          <div class="pricing-feature"><span class="check">✅</span> Notes & exercises</div>
+          <div class="pricing-feature"><span class="check">✅</span> Past papers (NCE)</div>
+        </div>
+        <a href="register.html" class="btn btn-outline w-full" style="justify-content:center;">Subscribe</a>
+      </div>
+
+      <!-- O-Level POPULAR -->
+      <div class="pricing-card popular" data-3months="1200" data-6months="2200" data-12months="3800">
+        <div class="popular-badge">POPULAR</div>
+        <div class="pricing-grade">O-Level</div>
+        <div class="pricing-level">Grade 10–11 (Cambridge)</div>
+        <div class="pricing-tabs">
+          <button class="pricing-tab active" data-duration="3months">3M</button>
+          <button class="pricing-tab" data-duration="6months">6M</button>
+          <button class="pricing-tab" data-duration="12months">12M</button>
+        </div>
+        <div class="pricing-amount">
+          <span class="pricing-currency">Rs</span>
+          <span class="pricing-price">1200</span>
+          <span class="pricing-period">/ plan</span>
+        </div>
+        <div class="pricing-features">
+          <div class="pricing-feature"><span class="check">✅</span> All O-Level subjects</div>
+          <div class="pricing-feature"><span class="check">✅</span> Cambridge syllabus</div>
+          <div class="pricing-feature"><span class="check">✅</span> Full past paper bank</div>
+          <div class="pricing-feature"><span class="check">✅</span> Examiner tips</div>
+          <div class="pricing-feature"><span class="check">✅</span> Priority WhatsApp support</div>
+        </div>
+        <a href="register.html" class="btn btn-primary w-full" style="justify-content:center;">Subscribe Now</a>
+      </div>
+
+      <!-- A-Level -->
+      <div class="pricing-card" data-3months="1500" data-6months="2700" data-12months="4800">
+        <div class="pricing-grade">A-Level</div>
+        <div class="pricing-level">Grade 12–13 (Cambridge)</div>
+        <div class="pricing-tabs">
+          <button class="pricing-tab active" data-duration="3months">3M</button>
+          <button class="pricing-tab" data-duration="6months">6M</button>
+          <button class="pricing-tab" data-duration="12months">12M</button>
+        </div>
+        <div class="pricing-amount">
+          <span class="pricing-currency">Rs</span>
+          <span class="pricing-price">1500</span>
+          <span class="pricing-period">/ plan</span>
+        </div>
+        <div class="pricing-features">
+          <div class="pricing-feature"><span class="check">✅</span> All A-Level subjects</div>
+          <div class="pricing-feature"><span class="check">✅</span> AS + A2 content</div>
+          <div class="pricing-feature"><span class="check">✅</span> University prep notes</div>
+          <div class="pricing-feature"><span class="check">✅</span> Past paper bank</div>
+          <div class="pricing-feature"><span class="check">✅</span> Priority support</div>
+        </div>
+        <a href="register.html" class="btn btn-outline w-full" style="justify-content:center;">Subscribe</a>
+      </div>
+    </div>
+
+    <p style="text-align:center;margin-top:1.5rem;font-size:0.85rem;color:var(--text-muted);">
+      💡 <strong>Save up to 25%</strong> with a 12-month plan compared to 3 months. All plans renew manually — no automatic charges.
+    </p>
+  </div>
+</section>
+
+<!-- PAYMENT METHODS -->
+<section class="section" style="background:var(--bg-secondary);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Payment Options</div>
+      <h2 class="section-title">How to Pay</h2>
+      <p class="section-subtitle">We offer multiple payment methods to suit every Mauritian family. After payment, contact us for account activation.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;">
+      <div>
+        <h3 style="margin-bottom:1.25rem;font-size:1.1rem;">Select Payment Method</h3>
+
+        <div class="payment-option" data-method="paypal" onclick="selectPayment(this)">
+          <div class="pay-icon">💳</div>
+          <div>
+            <div class="pay-title">PayPal (Online)</div>
+            <div class="pay-desc">Instant activation. Accepts international cards.</div>
+          </div>
+          <div class="radio"></div>
+        </div>
+        <div id="detail-paypal" class="payment-detail">
+          <h4>💳 Pay via PayPal</h4>
+          <p>Click the button below to pay securely online. Your account is activated immediately after successful payment.</p>
+          <div style="background:var(--bg-card);border-radius:8px;padding:1rem;text-align:center;margin-top:0.75rem;border:2px solid var(--primary);">
+            <div style="font-size:2rem;margin-bottom:0.5rem;">🔒</div>
+            <div style="font-weight:700;margin-bottom:0.3rem;">PayPal Secure Checkout</div>
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:1rem;">You'll be redirected to PayPal after choosing your plan and creating an account.</div>
+            <a href="register.html" class="btn btn-primary">Create Account First →</a>
+          </div>
+        </div>
+
+        <div class="payment-option selected" data-method="bank" onclick="selectPayment(this)">
+          <div class="pay-icon">🏦</div>
+          <div>
+            <div class="pay-title">MCB Bank Transfer</div>
+            <div class="pay-desc">Transfer to our MCB account. Manual activation within 24hrs.</div>
+          </div>
+          <div class="radio"></div>
+        </div>
+        <div id="detail-bank" class="payment-detail" style="display:block;">
+          <h4>🏦 MCB Bank Transfer Details</h4>
+          <p>Transfer your subscription amount to the following account, then send proof of payment via WhatsApp or email.</p>
+          <div class="detail-row"><span class="detail-key">Bank Name</span><span class="detail-val" data-copy="Mauritius Commercial Bank">MCB (Mauritius Commercial Bank)</span></div>
+          <div class="detail-row"><span class="detail-key">Account Name</span><span class="detail-val" data-copy="StutorAcademy">StutorAcademy Edu Services</span></div>
+          <div class="detail-row"><span class="detail-key">Account Number</span><span class="detail-val" data-copy="0001234567890">000-1234567-890 (tap to copy)</span></div>
+          <div class="detail-row"><span class="detail-key">Branch</span><span class="detail-val">Moka</span></div>
+          <p style="margin-top:0.75rem;color:var(--primary);font-weight:600;">⚠️ After transferring, WhatsApp us at +230 5XXX XXXX with your full name and transaction reference.</p>
+        </div>
+
+        <div class="payment-option" data-method="juice" onclick="selectPayment(this)">
+          <div class="pay-icon">📱</div>
+          <div>
+            <div class="pay-title">MCB Juice</div>
+            <div class="pay-desc">Mobile money transfer. Fastest local method.</div>
+          </div>
+          <div class="radio"></div>
+        </div>
+        <div id="detail-juice" class="payment-detail">
+          <h4>📱 MCB Juice Transfer</h4>
+          <p>Send the exact subscription amount via MCB Juice to the following number:</p>
+          <div class="detail-row"><span class="detail-key">MCB Juice Number</span><span class="detail-val" data-copy="52345678">+230 5XXX XXXX (tap to copy)</span></div>
+          <div class="detail-row"><span class="detail-key">Name</span><span class="detail-val">T. Choolun (StutorAcademy)</span></div>
+          <p style="margin-top:0.75rem;color:var(--primary);font-weight:600;">⚠️ After sending, WhatsApp us your name, grade level and transaction reference.</p>
+        </div>
+
+        <div class="payment-option" data-method="cash" onclick="selectPayment(this)">
+          <div class="pay-icon">💵</div>
+          <div>
+            <div class="pay-title">Cash Payment</div>
+            <div class="pay-desc">Pay in person at our Moka office. By appointment only.</div>
+          </div>
+          <div class="radio"></div>
+        </div>
+        <div id="detail-cash" class="payment-detail">
+          <h4>💵 Cash Payment</h4>
+          <p>Visit our office in Moka, Mauritius to pay in cash. Please call or WhatsApp beforehand to arrange an appointment.</p>
+          <div class="detail-row"><span class="detail-key">Address</span><span class="detail-val">Moka, Mauritius</span></div>
+          <div class="detail-row"><span class="detail-key">Contact</span><span class="detail-val">+230 5XXX XXXX</span></div>
+          <div class="detail-row"><span class="detail-key">Hours</span><span class="detail-val">Mon–Sat, 9am–5pm</span></div>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:1.25rem;font-size:1.1rem;">Activation Process</h3>
+        <div style="background:var(--bg-card);border-radius:var(--radius-lg);padding:2rem;border:1px solid var(--border);">
+          <div style="display:flex;flex-direction:column;gap:1.25rem;">
+            <div style="display:flex;gap:1rem;align-items:flex-start;">
+              <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:white;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;">1</div>
+              <div>
+                <div style="font-weight:700;margin-bottom:0.25rem;">Create Your Account</div>
+                <div style="font-size:0.85rem;color:var(--text-secondary);">Sign up at StutorAcademy.mu — takes under 2 minutes.</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:1rem;align-items:flex-start;">
+              <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:white;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;">2</div>
+              <div>
+                <div style="font-weight:700;margin-bottom:0.25rem;">Choose Your Plan</div>
+                <div style="font-size:0.85rem;color:var(--text-secondary);">Select your grade level and subscription duration.</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:1rem;align-items:flex-start;">
+              <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:white;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;">3</div>
+              <div>
+                <div style="font-weight:700;margin-bottom:0.25rem;">Make Payment</div>
+                <div style="font-size:0.85rem;color:var(--text-secondary);">Pay via your preferred method and send us proof of payment.</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:1rem;align-items:flex-start;">
+              <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--accent-green),#388e3c);color:white;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0;">✓</div>
+              <div>
+                <div style="font-weight:700;margin-bottom:0.25rem;">Account Activated</div>
+                <div style="font-size:0.85rem;color:var(--text-secondary);">We activate your account within 24 hours. You'll receive a confirmation email.</div>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:1.75rem;padding:1rem;background:rgba(216,27,138,0.06);border-radius:var(--radius);border:1px solid rgba(216,27,138,0.2);">
+            <div style="font-weight:700;font-size:0.9rem;margin-bottom:0.4rem;">💬 Need Help?</div>
+            <div style="font-size:0.82rem;color:var(--text-secondary);">WhatsApp: +230 5XXX XXXX<br/>Email: info@stutoracademy.mu<br/>Response time: within 2 hours</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Compare</div>
+      <h2 class="section-title">StutorAcademy vs Private Tuition</h2>
+    </div>
+    <div style="overflow-x:auto;border-radius:var(--radius);">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>StutorAcademy.mu</th>
+            <th>Private Tutor</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Cost per subject / month</td><td style="color:var(--accent-green);font-weight:700;">Rs ~200–400</td><td style="color:var(--accent-red);">Rs 1,500–3,000</td></tr>
+          <tr><td>Learn anytime (24/7)</td><td><span class="check-yes">✅</span></td><td><span class="check-no">❌</span></td></tr>
+          <tr><td>Replay lessons</td><td><span class="check-yes">✅</span></td><td><span class="check-no">❌</span></td></tr>
+          <tr><td>Multiple subjects included</td><td><span class="check-yes">✅</span></td><td><span class="check-no">❌ (pay per subject)</span></td></tr>
+          <tr><td>Past paper discussions</td><td><span class="check-yes">✅</span></td><td>Depends</td></tr>
+          <tr><td>Downloadable notes</td><td><span class="check-yes">✅</span></td><td><span class="check-no">❌</span></td></tr>
+          <tr><td>Study at your own pace</td><td><span class="check-yes">✅</span></td><td><span class="check-no">❌</span></td></tr>
+          <tr><td>Mobile access</td><td><span class="check-yes">✅</span></td><td><span class="check-no">❌</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--bg-secondary);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">FAQ</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div style="max-width:700px;margin:0 auto;" id="faqContainer">
+      <div class="faq-item">
+        <div class="faq-question">How long does account activation take? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Account activation is done manually by our team. Once payment is confirmed, we activate your account within 24 hours (usually within 2 hours during business hours). You'll receive an email confirmation.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Can I access courses on my mobile phone? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Yes! StutorAcademy.mu is fully responsive and works on any device — smartphone, tablet or desktop. No app download required.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">What subjects are included in my subscription? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Your subscription covers ALL subjects available for your chosen grade level. For O-Level, that means Mathematics, Physics, Chemistry, Biology, Accounting, Economics, English, French and more — all in one plan.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Can I subscribe for a second grade level? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">Each subscription covers one grade level. If you need access to multiple grade levels, you can purchase separate subscriptions. Contact us for a multi-grade discount.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">What happens when my subscription expires? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">When your subscription expires, your access to course content is paused. Your account and all progress is saved. Simply renew your subscription to restore full access.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Is there a refund policy? <span class="faq-toggle">+</span></div>
+        <div class="faq-answer">We offer a 7-day money-back guarantee if you are unsatisfied with the content quality. Contact us at info@stutoracademy.mu within 7 days of activation to request a refund.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="footer-logo-text">Stutor<span>Academy</span>.mu</div></div>
+        <p class="footer-tagline">Learn Today, Lead Tomorrow.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">f</a>
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">▶</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-section-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="courses.html" class="footer-link">Courses</a>
+          <a href="subscriptions.html" class="footer-link">Subscriptions</a>
+          <a href="how-to.html" class="footer-link">How To Guide</a>
+          <a href="contact.html" class="footer-link">Contact Us</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-section-title">Plans</div>
+        <div class="footer-links">
+          <a href="#" class="footer-link">Grade 8 Plan</a>
+          <a href="#" class="footer-link">Grade 9 Plan</a>
+          <a href="#" class="footer-link">O-Level Plan</a>
+          <a href="#" class="footer-link">A-Level Plan</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-section-title">Contact</div>
+        <div class="footer-contact-item"><span class="icon">📞</span><span>+230 5XXX XXXX</span></div>
+        <div class="footer-contact-item"><span class="icon">✉️</span><span>info@stutoracademy.mu</span></div>
+        <div class="footer-contact-item"><span class="icon">📍</span><span>Moka, Mauritius</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 StutorAcademy.mu — All Rights Reserved</span>
+      <div class="footer-dots">
+        <span class="footer-dot red"></span><span class="footer-dot yellow"></span>
+        <span class="footer-dot green"></span><span class="footer-dot blue"></span><span class="footer-dot pink"></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" class="toast"></div>
+<script src="assets/js/main.js"></script>
+<script>
+function selectPayment(el) {
+  document.querySelectorAll('.payment-option').forEach(o => {
+    o.classList.remove('selected');
+  });
+  document.querySelectorAll('.payment-detail').forEach(d => d.style.display = 'none');
+  el.classList.add('selected');
+  const detail = document.getElementById('detail-' + el.dataset.method);
+  if (detail) detail.style.display = 'block';
+}
+// FAQ accordion
+document.querySelectorAll('.faq-question').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const answer = item.querySelector('.faq-answer');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-answer').classList.remove('open');
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      answer.classList.add('open');
+    }
+  });
+});
+</script>
+</body>
+</html>

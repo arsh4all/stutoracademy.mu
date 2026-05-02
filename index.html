@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StutorAcademy.mu — Learn Today, Lead Tomorrow</title>
+  <meta name="description" content="Online tutoring platform for Mauritius. Grade 8–13, Cambridge O-Level & A-Level. Video lessons, notes, exercises and past papers." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80'%3E%3Ctext x='10' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%231a237e'%3EStutor%3C/text%3E%3Ctext x='118' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%23D81B8A'%3EAcademy%3C/text%3E%3C/svg%3E" alt="StutorAcademy" />
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="subscriptions.html" class="nav-link">Subscriptions</a>
+        <a href="announcements.html" class="nav-link">Announcements</a>
+        <a href="how-to.html" class="nav-link">How To</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" title="Toggle dark mode">🌙</button>
+        <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class="mobile-nav-link">🏠 Home</a>
+  <a href="courses.html" class="mobile-nav-link">📚 Courses</a>
+  <a href="subscriptions.html" class="mobile-nav-link">💳 Subscriptions</a>
+  <a href="announcements.html" class="mobile-nav-link">📢 Announcements</a>
+  <a href="how-to.html" class="mobile-nav-link">❓ How To</a>
+  <a href="about.html" class="mobile-nav-link">ℹ️ About</a>
+  <a href="contact.html" class="mobile-nav-link">📞 Contact</a>
+  <div class="mobile-menu-actions">
+    <a href="login.html" class="btn btn-outline">Sign In</a>
+    <a href="register.html" class="btn btn-primary">Get Started</a>
+  </div>
+</div>
+
+<!-- ── HERO SECTION ── -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Mauritius #1 Online Tuition Platform
+        </div>
+        <h1 class="hero-title">
+          Learn from the<br/>
+          <span class="highlight">Comfort of Home</span>
+        </h1>
+        <p class="hero-description">
+          Quality Cambridge O-Level & A-Level education for Mauritian students.
+          Grades 8–13 covered with expert-crafted video lessons, notes, exercises and past papers.
+        </p>
+        <div class="hero-actions">
+          <a href="courses.html" class="btn btn-primary btn-lg">🚀 Explore Courses</a>
+          <a href="subscriptions.html" class="btn btn-outline btn-lg">💳 View Plans</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="number" data-count="2500" data-suffix="+">0</div>
+            <div class="label">Students</div>
+          </div>
+          <div class="hero-stat">
+            <div class="number" data-count="9" data-suffix="">0</div>
+            <div class="label">Subjects</div>
+          </div>
+          <div class="hero-stat">
+            <div class="number" data-count="500" data-suffix="+">0</div>
+            <div class="label">Video Lessons</div>
+          </div>
+          <div class="hero-stat">
+            <div class="number" data-count="6" data-suffix="">0</div>
+            <div class="label">Years Experience</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="floating-badge floating-badge-1">
+          <span class="fb-icon">🏆</span>
+          <span>98% Pass Rate</span>
+        </div>
+        <div class="hero-card-main">
+          <div class="card-header">
+            <div class="avatar">A</div>
+            <div>
+              <div class="card-title">Ananya's Progress</div>
+              <div class="card-subtitle">Grade 11 — O-Level</div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label">
+              <span>📐 Mathematics</span>
+              <span>78%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill pink" data-width="78%"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label">
+              <span>⚗️ Chemistry</span>
+              <span>65%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill blue" data-width="65%"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label">
+              <span>🌿 Biology</span>
+              <span>82%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill green" data-width="82%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-badge floating-badge-2">
+          <span class="fb-icon">📹</span>
+          <span>Session 12 Complete</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── GRADE LEVELS ── -->
+<section class="section" style="background: var(--bg-secondary);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Academic Levels</div>
+      <h2 class="section-title">Choose Your Grade Level</h2>
+      <p class="section-subtitle">From Grade 8 to A-Level, we've got every stage of your academic journey covered.</p>
+    </div>
+    <div class="grades-grid">
+      <a href="courses.html?grade=grade8" class="grade-card">
+        <div class="grade-icon pink">📗</div>
+        <div class="grade-title">Grade 8</div>
+        <div class="grade-subtitle">Foundation Level</div>
+        <div class="grade-subjects-count">6 Subjects Available</div>
+      </a>
+      <a href="courses.html?grade=grade9" class="grade-card">
+        <div class="grade-icon blue">📘</div>
+        <div class="grade-title">Grade 9 (NCE)</div>
+        <div class="grade-subtitle">NCE Preparation</div>
+        <div class="grade-subjects-count">7 Subjects Available</div>
+      </a>
+      <a href="courses.html?grade=olevel" class="grade-card">
+        <div class="grade-icon green">📙</div>
+        <div class="grade-title">O-Level (Gr. 10–11)</div>
+        <div class="grade-subtitle">Cambridge O-Level</div>
+        <div class="grade-subjects-count">9 Subjects Available</div>
+      </a>
+      <a href="courses.html?grade=alevel" class="grade-card">
+        <div class="grade-icon purple">📕</div>
+        <div class="grade-title">A-Level (Gr. 12–13)</div>
+        <div class="grade-subtitle">Cambridge A-Level</div>
+        <div class="grade-subjects-count">7 Subjects Available</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── SUBJECTS ── -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Subjects</div>
+      <h2 class="section-title">All Subjects Covered</h2>
+      <p class="section-subtitle">Complete curriculum coverage with structured sessions, video lessons and past paper analysis.</p>
+    </div>
+    <div class="subjects-grid">
+      <a href="courses.html?subject=maths" class="subject-card math">
+        <div class="subject-icon">📐</div>
+        <div class="subject-title">Mathematics</div>
+        <div class="subject-desc">Pure & Applied Maths (9709, 4024)</div>
+        <div class="subject-meta">
+          <span class="subject-sessions">30+ Sessions</span>
+          <span>→</span>
+        </div>
+      </a>
+      <a href="courses.html?subject=physics" class="subject-card physics">
+        <div class="subject-icon">⚛️</div>
+        <div class="subject-title">Physics</div>
+        <div class="subject-desc">Cambridge 9702 syllabus covered</div>
+        <div class="subject-meta">
+          <span class="subject-sessions">28+ Sessions</span>
+          <span>→</span>
+        </div>
+      </a>
+      <a href="courses.html?subject=chemistry" class="subject-card chemistry">
+        <div class="subject-icon">⚗️</div>
+        <div class="subject-title">Chemistry</div>
+        <div class="subject-desc">Organic, Inorganic & Physical</div>
+        <div class="subject-meta">
+          <span class="subject-sessions">32+ Sessions</span>
+          <span>→</span>
+        </div>
+      </a>
+      <a href="courses.html?subject=biology" class="subject-card biology">
+        <div class="subject-icon">🌿</div>
+        <div class="subject-title">Biology</div>
+        <div class="subject-desc">Cambridge 9700 — full coverage</div>
+        <div class="subject-meta">
+          <span class="subject-sessions">26+ Sessions</span>
+          <span>→</span>
+        </div>
+      </a>
+      <a href="courses.html?subject=accounting" class="subject-card accounting">
+        <div class="subject-icon">📊</div>
+        <div class="subject-title">Accounting</div>
+        <div class="subject-desc">Financial & Management Accounting</div>
+        <div class="subject-meta">
+          <span class="subject-sessions">24+ Sessions</span>
+          <span>→</span>
+        </div>
+      </a>
+      <a href="courses.html?subject=economics" class="subject-card economics">
+        <div class="subject-icon">📈</div>
+        <div class="subject-title">Economics</div>
+        <div class="subject-desc">Micro & Macroeconomics</div>
+        <div class="subject-meta">
+          <span class="subject-sessions">22+ Sessions</span>
+          <span>→</span>
+        </div>
+      </a>
+      <a href="courses.html?subject=english" class="subject-card english">
+        <div class="subject-icon">📝</div>
+        <div class="subject-title">English</div>
+        <div class="subject-desc">Language & Literature skills</div>
+        <div class="subject-meta">
+          <span class="subject-sessions">20+ Sessions</span>
+          <span>→</span>
+        </div>
+      </a>
+      <a href="courses.html?subject=french" class="subject-card french">
+        <div class="subject-icon">🇫🇷</div>
+        <div class="subject-title">French</div>
+        <div class="subject-desc">Language, grammar & oral prep</div>
+        <div class="subject-meta">
+          <span class="subject-sessions">18+ Sessions</span>
+          <span>→</span>
+        </div>
+      </a>
+      <a href="courses.html?subject=gp" class="subject-card general">
+        <div class="subject-icon">🌍</div>
+        <div class="subject-title">General Paper</div>
+        <div class="subject-desc">Critical thinking & essay writing</div>
+        <div class="subject-meta">
+          <span class="subject-sessions">16+ Sessions</span>
+          <span>→</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ── -->
+<section class="section" style="background: var(--bg-secondary);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">Start Learning in 4 Easy Steps</h2>
+    </div>
+    <div class="how-grid">
+      <div class="how-step">
+        <div class="how-number">1</div>
+        <div class="how-title">Create Account</div>
+        <div class="how-desc">Sign up with your email, Google or Facebook account in under 2 minutes.</div>
+      </div>
+      <div class="how-step">
+        <div class="how-number">2</div>
+        <div class="how-title">Choose a Plan</div>
+        <div class="how-desc">Pick a subscription plan that fits your grade level and budget — 3, 6 or 12 months.</div>
+      </div>
+      <div class="how-step">
+        <div class="how-number">3</div>
+        <div class="how-title">Make Payment</div>
+        <div class="how-desc">Pay via PayPal, MCB bank transfer, MCB Juice or cash. Our team activates your account.</div>
+      </div>
+      <div class="how-step">
+        <div class="how-number">4</div>
+        <div class="how-title">Start Learning</div>
+        <div class="how-desc">Access unlimited video lessons, notes, exercises and past papers — anytime, anywhere.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FEATURES ── -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Why StutorAcademy</div>
+      <h2 class="section-title">Everything You Need to Succeed</h2>
+      <p class="section-subtitle">We've designed every feature with the Mauritian student in mind.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon pink">🎬</div>
+        <div class="feature-title">HD Video Lessons</div>
+        <div class="feature-desc">Full chapter video explanations by experienced Mauritian educators, structured session by session.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon blue">📝</div>
+        <div class="feature-title">Detailed Notes</div>
+        <div class="feature-desc">Comprehensive PDF notes for every chapter — perfect for revision and quick reference.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon green">📂</div>
+        <div class="feature-title">Exercise Files</div>
+        <div class="feature-desc">Practice exercises with worked corrections to reinforce learning after each session.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon yellow">📋</div>
+        <div class="feature-title">Past Papers</div>
+        <div class="feature-desc">Detailed past paper discussions and model answers for Cambridge exams dating back years.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon purple">🌙</div>
+        <div class="feature-title">Night Mode</div>
+        <div class="feature-desc">Easy on the eyes with our dark theme — study late without straining your vision.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon red">📱</div>
+        <div class="feature-title">Study Anywhere</div>
+        <div class="feature-desc">Fully responsive on mobile, tablet and desktop — learn at home, at school or on the go.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRICING PREVIEW ── -->
+<section class="section" style="background: var(--bg-secondary);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Affordable Plans</div>
+      <h2 class="section-title">Cheaper Than Private Tuition</h2>
+      <p class="section-subtitle">Access all sessions for your grade level. No hidden fees — one subscription, unlimited learning.</p>
+    </div>
+    <div class="pricing-grid">
+      <!-- Grade 8 -->
+      <div class="pricing-card" data-3months="900" data-6months="1600" data-12months="2800">
+        <div class="pricing-grade">Grade 8</div>
+        <div class="pricing-level">Foundation Level</div>
+        <div class="pricing-tabs">
+          <button class="pricing-tab active" data-duration="3months">3M</button>
+          <button class="pricing-tab" data-duration="6months">6M</button>
+          <button class="pricing-tab" data-duration="12months">12M</button>
+        </div>
+        <div class="pricing-amount">
+          <span class="pricing-currency">Rs</span>
+          <span class="pricing-price">900</span>
+          <span class="pricing-period">/ plan</span>
+        </div>
+        <div class="pricing-features">
+          <div class="pricing-feature"><span class="check">✅</span> All Grade 8 subjects</div>
+          <div class="pricing-feature"><span class="check">✅</span> Unlimited video access</div>
+          <div class="pricing-feature"><span class="check">✅</span> Notes & exercises</div>
+          <div class="pricing-feature"><span class="check">✅</span> Mobile + desktop</div>
+        </div>
+        <a href="subscriptions.html" class="btn btn-outline w-full" style="justify-content:center;">Get Started</a>
+      </div>
+
+      <!-- Grade 9 -->
+      <div class="pricing-card" data-3months="950" data-6months="1700" data-12months="3000">
+        <div class="pricing-grade">Grade 9</div>
+        <div class="pricing-level">NCE Preparation</div>
+        <div class="pricing-tabs">
+          <button class="pricing-tab active" data-duration="3months">3M</button>
+          <button class="pricing-tab" data-duration="6months">6M</button>
+          <button class="pricing-tab" data-duration="12months">12M</button>
+        </div>
+        <div class="pricing-amount">
+          <span class="pricing-currency">Rs</span>
+          <span class="pricing-price">950</span>
+          <span class="pricing-period">/ plan</span>
+        </div>
+        <div class="pricing-features">
+          <div class="pricing-feature"><span class="check">✅</span> All Grade 9 subjects</div>
+          <div class="pricing-feature"><span class="check">✅</span> NCE-focused content</div>
+          <div class="pricing-feature"><span class="check">✅</span> Notes & exercises</div>
+          <div class="pricing-feature"><span class="check">✅</span> Past paper access</div>
+        </div>
+        <a href="subscriptions.html" class="btn btn-outline w-full" style="justify-content:center;">Get Started</a>
+      </div>
+
+      <!-- O-Level — POPULAR -->
+      <div class="pricing-card popular" data-3months="1200" data-6months="2200" data-12months="3800">
+        <div class="popular-badge">POPULAR</div>
+        <div class="pricing-grade">O-Level</div>
+        <div class="pricing-level">Grade 10–11</div>
+        <div class="pricing-tabs">
+          <button class="pricing-tab active" data-duration="3months">3M</button>
+          <button class="pricing-tab" data-duration="6months">6M</button>
+          <button class="pricing-tab" data-duration="12months">12M</button>
+        </div>
+        <div class="pricing-amount">
+          <span class="pricing-currency">Rs</span>
+          <span class="pricing-price">1200</span>
+          <span class="pricing-period">/ plan</span>
+        </div>
+        <div class="pricing-features">
+          <div class="pricing-feature"><span class="check">✅</span> All O-Level subjects</div>
+          <div class="pricing-feature"><span class="check">✅</span> Cambridge 9-5 prep</div>
+          <div class="pricing-feature"><span class="check">✅</span> Full past paper bank</div>
+          <div class="pricing-feature"><span class="check">✅</span> Priority support</div>
+        </div>
+        <a href="subscriptions.html" class="btn btn-primary w-full" style="justify-content:center;">Get Started</a>
+      </div>
+
+      <!-- A-Level -->
+      <div class="pricing-card" data-3months="1500" data-6months="2700" data-12months="4800">
+        <div class="pricing-grade">A-Level</div>
+        <div class="pricing-level">Grade 12–13</div>
+        <div class="pricing-tabs">
+          <button class="pricing-tab active" data-duration="3months">3M</button>
+          <button class="pricing-tab" data-duration="6months">6M</button>
+          <button class="pricing-tab" data-duration="12months">12M</button>
+        </div>
+        <div class="pricing-amount">
+          <span class="pricing-currency">Rs</span>
+          <span class="pricing-price">1500</span>
+          <span class="pricing-period">/ plan</span>
+        </div>
+        <div class="pricing-features">
+          <div class="pricing-feature"><span class="check">✅</span> All A-Level subjects</div>
+          <div class="pricing-feature"><span class="check">✅</span> AS & A2 content</div>
+          <div class="pricing-feature"><span class="check">✅</span> University prep notes</div>
+          <div class="pricing-feature"><span class="check">✅</span> Examiner tips</div>
+        </div>
+        <a href="subscriptions.html" class="btn btn-outline w-full" style="justify-content:center;">Get Started</a>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:1.5rem; font-size:0.88rem; color:var(--text-muted);">
+      All prices in Mauritian Rupees (MUR). Multiple payment options available.
+      <a href="subscriptions.html" style="color:var(--primary);font-weight:600;">View full pricing →</a>
+    </p>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Student Reviews</div>
+      <h2 class="section-title">What Our Students Say</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"StutorAcademy helped me jump from a D to an A in Chemistry in just one term. The video explanations are incredibly clear and the past paper sessions are gold."</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">P</div>
+          <div>
+            <div class="testimonial-name">Priya Ramdhony</div>
+            <div class="testimonial-grade">O-Level, Grade 11</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"Best investment my parents made. I used to struggle with A-Level Maths but now I actually enjoy it. Mr. Choolun's teaching style is amazing — breaks everything down perfectly."</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">K</div>
+          <div>
+            <div class="testimonial-name">Kevin Ng</div>
+            <div class="testimonial-grade">A-Level, Grade 13</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"I signed up for Grade 9 Economics and Biology. The notes are super detailed and the exercises helped me prepare for my NCE. Passed with distinction!"</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">S</div>
+          <div>
+            <div class="testimonial-name">Shreya Bissessur</div>
+            <div class="testimonial-grade">Grade 9 (NCE)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA SECTION ── -->
+<section class="section-sm">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Ready to Start Your Academic Journey?</h2>
+      <p>Join thousands of Mauritian students already achieving top results with StutorAcademy. Start today — your future self will thank you.</p>
+      <div class="cta-actions">
+        <a href="register.html" class="btn btn-primary btn-lg">🎓 Create Free Account</a>
+        <a href="how-to.html" class="btn btn-outline-white btn-lg">📖 How It Works</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-text">Stutor<span>Academy</span>.mu</div>
+        </div>
+        <p class="footer-tagline">Learn Today, Lead Tomorrow — Mauritius' trusted online tuition platform for secondary school students.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" title="Facebook">f</a>
+          <a href="#" class="social-btn" title="Instagram">📸</a>
+          <a href="#" class="social-btn" title="YouTube">▶</a>
+          <a href="#" class="social-btn" title="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-section-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="courses.html" class="footer-link">Courses</a>
+          <a href="subscriptions.html" class="footer-link">Subscriptions</a>
+          <a href="announcements.html" class="footer-link">Announcements</a>
+          <a href="how-to.html" class="footer-link">How To Guide</a>
+          <a href="about.html" class="footer-link">About Us</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-section-title">Subjects</div>
+        <div class="footer-links">
+          <a href="courses.html?subject=maths" class="footer-link">Mathematics</a>
+          <a href="courses.html?subject=physics" class="footer-link">Physics</a>
+          <a href="courses.html?subject=chemistry" class="footer-link">Chemistry</a>
+          <a href="courses.html?subject=biology" class="footer-link">Biology</a>
+          <a href="courses.html?subject=economics" class="footer-link">Economics</a>
+          <a href="courses.html?subject=accounting" class="footer-link">Accounting</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-section-title">Contact Us</div>
+        <div class="footer-contact-item">
+          <span class="icon">📍</span>
+          <span>Moka, Mauritius</span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon">📞</span>
+          <span>+230 5XXX XXXX</span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon">✉️</span>
+          <span>info@stutoracademy.mu</span>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon">⏰</span>
+          <span>Mon–Sat: 8am – 6pm</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 StutorAcademy.mu — All Rights Reserved</span>
+      <div class="footer-dots">
+        <span class="footer-dot red"></span>
+        <span class="footer-dot yellow"></span>
+        <span class="footer-dot green"></span>
+        <span class="footer-dot blue"></span>
+        <span class="footer-dot pink"></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" class="toast"></div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

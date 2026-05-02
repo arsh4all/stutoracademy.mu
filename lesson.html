@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Session 12: Quadratic Equations — Mathematics — StutorAcademy.mu</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar" style="position:fixed;">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80'%3E%3Ctext x='10' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%231a237e'%3EStutor%3C/text%3E%3Ctext x='118' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%23D81B8A'%3EAcademy%3C/text%3E%3C/svg%3E" alt="StutorAcademy" />
+      </a>
+      <div style="flex:1;padding:0 1rem;overflow:hidden;">
+        <div style="font-size:0.82rem;color:var(--text-muted);">O-Level Mathematics</div>
+        <div style="font-size:0.92rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Session 12 — Quadratic Equations</div>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle">🌙</button>
+        <a href="dashboard.html" class="btn btn-outline btn-sm">← Dashboard</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- LESSON LAYOUT -->
+<div class="lesson-layout">
+
+  <!-- MAIN CONTENT -->
+  <main class="lesson-main" style="background:var(--bg-secondary);">
+
+    <!-- Video Player -->
+    <div class="video-container">
+      <div class="video-placeholder">
+        <div class="video-play-btn" id="videoPlayBtn">▶</div>
+        <div style="font-size:1rem;font-weight:600;margin-bottom:0.25rem;">Session 12: Quadratic Equations</div>
+        <div style="font-size:0.82rem;opacity:0.75;">Click to play · 45 minutes</div>
+      </div>
+    </div>
+
+    <!-- Lesson Navigation -->
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.5rem;">
+      <button class="btn btn-outline btn-sm" onclick="showToast('Loading previous session...','info')">← Session 11</button>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <span style="font-size:0.85rem;color:var(--text-muted);">Session 12 of 32</span>
+        <div style="background:var(--bg-card);border-radius:20px;padding:0.3rem 0.8rem;font-size:0.8rem;font-weight:600;border:1px solid var(--border);">
+          <span style="color:var(--primary);">38%</span> complete
+        </div>
+      </div>
+      <button class="btn btn-primary btn-sm" onclick="showToast('Loading next session...','info')">Session 13 →</button>
+    </div>
+
+    <!-- Tabs -->
+    <div class="lesson-tabs">
+      <div class="lesson-tab active" data-panel="notes-panel">📝 Notes</div>
+      <div class="lesson-tab" data-panel="exercises-panel">✏️ Exercises</div>
+      <div class="lesson-tab" data-panel="corrections-panel">✅ Corrections</div>
+      <div class="lesson-tab" data-panel="pastpaper-panel">📋 Past Papers</div>
+    </div>
+
+    <!-- Notes Panel -->
+    <div id="notes-panel" class="lesson-panel lesson-notes">
+      <h3 style="color:var(--secondary);margin-bottom:1rem;">Session 12: Quadratic Equations</h3>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-bottom:1.5rem;">
+        <button class="btn btn-outline btn-sm" onclick="showToast('PDF notes downloading...','success')">📥 Download Notes PDF</button>
+        <button class="btn btn-outline btn-sm" onclick="showToast('Exercise file downloading...','success')">📥 Download Exercise File</button>
+      </div>
+
+      <h4>1. Definition of a Quadratic Equation</h4>
+      <p>A quadratic equation is a polynomial equation of degree 2, having the standard form:</p>
+      <div style="background:var(--bg-secondary);border-radius:var(--radius);padding:1rem;margin:0.75rem 0;border-left:4px solid var(--primary);font-family:monospace;font-size:1rem;">
+        ax² + bx + c = 0 &nbsp;&nbsp; where a ≠ 0
+      </div>
+      <p>Where <strong>a</strong>, <strong>b</strong>, and <strong>c</strong> are real numbers and <strong>a</strong> is the coefficient of x².</p>
+
+      <h4>2. Methods of Solving Quadratic Equations</h4>
+      <p>There are three main methods to solve a quadratic equation:</p>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1rem 0;">
+        <div style="background:rgba(216,27,138,0.06);border-radius:var(--radius);padding:1rem;text-align:center;border:1px solid rgba(216,27,138,0.15);">
+          <div style="font-size:1.5rem;margin-bottom:0.5rem;">✂️</div>
+          <div style="font-weight:700;font-size:0.9rem;">Factorisation</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.3rem;">Express as product of two binomials</div>
+        </div>
+        <div style="background:rgba(30,136,229,0.06);border-radius:var(--radius);padding:1rem;text-align:center;border:1px solid rgba(30,136,229,0.15);">
+          <div style="font-size:1.5rem;margin-bottom:0.5rem;">🔲</div>
+          <div style="font-weight:700;font-size:0.9rem;">Completing the Square</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.3rem;">Transform into (x + p)² = q form</div>
+        </div>
+        <div style="background:rgba(67,160,71,0.06);border-radius:var(--radius);padding:1rem;text-align:center;border:1px solid rgba(67,160,71,0.15);">
+          <div style="font-size:1.5rem;margin-bottom:0.5rem;">📏</div>
+          <div style="font-weight:700;font-size:0.9rem;">Quadratic Formula</div>
+          <div style="font-size:0.8rem;color:var(--text-muted);margin-top:0.3rem;">Universal formula for all cases</div>
+        </div>
+      </div>
+
+      <h4>3. The Quadratic Formula</h4>
+      <p>For any quadratic equation ax² + bx + c = 0, the solutions are:</p>
+      <div style="background:var(--secondary);border-radius:var(--radius);padding:1.25rem;margin:0.75rem 0;text-align:center;color:white;font-size:1.1rem;">
+        x = (−b ± √(b² − 4ac)) / 2a
+      </div>
+
+      <h4>4. The Discriminant</h4>
+      <p>The discriminant <strong>Δ = b² − 4ac</strong> tells us about the nature of roots:</p>
+      <div style="display:flex;flex-direction:column;gap:0.5rem;margin:0.75rem 0;">
+        <div style="display:flex;align-items:center;gap:0.75rem;padding:0.6rem;background:rgba(67,160,71,0.06);border-radius:8px;">
+          <span style="color:var(--accent-green);font-weight:700;">Δ &gt; 0</span>
+          <span style="font-size:0.88rem;color:var(--text-secondary);">Two distinct real roots (different values)</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.75rem;padding:0.6rem;background:rgba(30,136,229,0.06);border-radius:8px;">
+          <span style="color:var(--accent-blue);font-weight:700;">Δ = 0</span>
+          <span style="font-size:0.88rem;color:var(--text-secondary);">Two equal real roots (repeated root)</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.75rem;padding:0.6rem;background:rgba(229,57,53,0.06);border-radius:8px;">
+          <span style="color:var(--accent-red);font-weight:700;">Δ &lt; 0</span>
+          <span style="font-size:0.88rem;color:var(--text-secondary);">No real roots (complex/imaginary roots)</span>
+        </div>
+      </div>
+
+      <h4>5. Worked Example</h4>
+      <p>Solve: <strong>2x² − 5x − 3 = 0</strong></p>
+      <div style="background:var(--bg-secondary);border-radius:var(--radius);padding:1rem;margin:0.75rem 0;line-height:2;">
+        <strong>Using the quadratic formula:</strong> a = 2, b = −5, c = −3<br/>
+        Δ = (−5)² − 4(2)(−3) = 25 + 24 = <span style="color:var(--accent-green);font-weight:700;">49</span><br/>
+        x = (5 ± √49) / 4 = (5 ± 7) / 4<br/>
+        x₁ = (5 + 7) / 4 = <span style="color:var(--primary);font-weight:700;">3</span> &nbsp;&nbsp; or &nbsp;&nbsp;
+        x₂ = (5 − 7) / 4 = <span style="color:var(--primary);font-weight:700;">−½</span>
+      </div>
+    </div>
+
+    <!-- Exercises Panel -->
+    <div id="exercises-panel" class="lesson-panel" style="display:none;">
+      <h3 style="margin-bottom:1rem;">Session 12 — Exercises</h3>
+      <div style="display:flex;gap:0.75rem;margin-bottom:1.5rem;">
+        <button class="btn btn-outline btn-sm" onclick="showToast('Exercise PDF downloading...','success')">📥 Download Exercise PDF</button>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:1.25rem;">
+        <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--border);">
+          <div style="font-weight:700;margin-bottom:0.75rem;color:var(--primary);">Question 1</div>
+          <p style="font-size:0.9rem;margin-bottom:1rem;">Solve the quadratic equation: <strong>x² − 7x + 12 = 0</strong></p>
+          <details style="font-size:0.88rem;">
+            <summary style="cursor:pointer;color:var(--primary);font-weight:600;">Show hint</summary>
+            <div style="margin-top:0.5rem;color:var(--text-secondary);">Try factorisation: find two numbers that multiply to +12 and add to −7.</div>
+          </details>
+        </div>
+        <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--border);">
+          <div style="font-weight:700;margin-bottom:0.75rem;color:var(--primary);">Question 2</div>
+          <p style="font-size:0.9rem;margin-bottom:1rem;">Use the discriminant to determine the nature of roots of: <strong>3x² + 2x + 5 = 0</strong></p>
+          <details style="font-size:0.88rem;">
+            <summary style="cursor:pointer;color:var(--primary);font-weight:600;">Show hint</summary>
+            <div style="margin-top:0.5rem;color:var(--text-secondary);">Calculate Δ = b² − 4ac and interpret the result.</div>
+          </details>
+        </div>
+        <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--border);">
+          <div style="font-weight:700;margin-bottom:0.75rem;color:var(--primary);">Question 3</div>
+          <p style="font-size:0.9rem;margin-bottom:1rem;">By completing the square, solve: <strong>x² + 6x − 7 = 0</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Corrections Panel -->
+    <div id="corrections-panel" class="lesson-panel" style="display:none;">
+      <h3 style="margin-bottom:1rem;">Session 12 — Worked Corrections</h3>
+      <div style="display:flex;gap:0.75rem;margin-bottom:1.5rem;">
+        <button class="btn btn-outline btn-sm" onclick="showToast('Corrections PDF downloading...','success')">📥 Download Corrections PDF</button>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:1.25rem;">
+        <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--border);border-left:4px solid var(--accent-green);">
+          <div style="font-weight:700;margin-bottom:0.75rem;">Question 1 — Solution</div>
+          <p style="font-size:0.9rem;color:var(--text-secondary);">x² − 7x + 12 = 0<br/>Factors of 12 that sum to −7: <strong>−3</strong> and <strong>−4</strong><br/>(x − 3)(x − 4) = 0<br/>∴ <span style="color:var(--primary);font-weight:700;">x = 3 or x = 4</span></p>
+        </div>
+        <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--border);border-left:4px solid var(--accent-green);">
+          <div style="font-weight:700;margin-bottom:0.75rem;">Question 2 — Solution</div>
+          <p style="font-size:0.9rem;color:var(--text-secondary);">Δ = (2)² − 4(3)(5) = 4 − 60 = <strong>−56</strong><br/>Since Δ &lt; 0, the equation has <span style="color:var(--accent-red);font-weight:700;">no real roots</span>.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Past Paper Panel -->
+    <div id="pastpaper-panel" class="lesson-panel" style="display:none;">
+      <h3 style="margin-bottom:1rem;">Past Paper Questions — Quadratic Equations</h3>
+      <div style="display:flex;flex-direction:column;gap:1rem;">
+        <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--border);">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;">
+            <span class="badge badge-blue">Cambridge 2023 — Paper 1</span>
+            <button class="btn btn-outline btn-sm" onclick="showToast('Opening past paper video...','info')">▶ Watch Discussion</button>
+          </div>
+          <p style="font-size:0.9rem;color:var(--text-secondary);">A quadratic equation x² + px + q = 0 has roots α and β. Given that α + β = 5 and αβ = 6, find the values of p and q.</p>
+        </div>
+        <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--border);">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;">
+            <span class="badge badge-blue">Cambridge 2022 — Paper 2</span>
+            <button class="btn btn-outline btn-sm" onclick="showToast('Opening past paper video...','info')">▶ Watch Discussion</button>
+          </div>
+          <p style="font-size:0.9rem;color:var(--text-secondary);">Show that the equation 2kx² − 3x + k = 0, where k is a positive constant, always has two distinct real roots.</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- SESSION SIDEBAR -->
+  <aside class="lesson-sidebar">
+    <div class="lesson-sidebar-header">
+      📐 O-Level Mathematics — All Sessions
+    </div>
+    <div class="sidebar-session" onclick="window.location.href='lesson.html'">
+      <div class="sidebar-session-num">Session 1</div>
+      <div class="sidebar-session-title">Introduction to Algebra</div>
+    </div>
+    <div class="sidebar-session" onclick="window.location.href='lesson.html'">
+      <div class="sidebar-session-num">Session 2</div>
+      <div class="sidebar-session-title">Indices and Surds</div>
+    </div>
+    <div class="sidebar-session" onclick="window.location.href='lesson.html'">
+      <div class="sidebar-session-num">Session 3</div>
+      <div class="sidebar-session-title">Logarithms</div>
+    </div>
+    <div class="sidebar-session" onclick="window.location.href='lesson.html'">
+      <div class="sidebar-session-num">Session 4</div>
+      <div class="sidebar-session-title">Coordinate Geometry</div>
+    </div>
+    <div class="sidebar-session" onclick="window.location.href='lesson.html'">
+      <div class="sidebar-session-num">Session 5</div>
+      <div class="sidebar-session-title">Functions and Graphs</div>
+    </div>
+    <div class="sidebar-session active">
+      <div class="sidebar-session-num">Session 12 ← Current</div>
+      <div class="sidebar-session-title">Quadratic Equations</div>
+    </div>
+    <div class="sidebar-session">
+      <div class="sidebar-session-num">Session 13</div>
+      <div class="sidebar-session-title">Polynomials</div>
+    </div>
+    <div class="sidebar-session">
+      <div class="sidebar-session-num">Session 14</div>
+      <div class="sidebar-session-title">Inequalities</div>
+    </div>
+    <div class="sidebar-session locked">
+      <div class="sidebar-session-num">Session 20</div>
+      <div class="sidebar-session-title" style="opacity:0.5;">Trigonometry I 🔒</div>
+      <div class="sidebar-session-lock">Locked</div>
+    </div>
+    <div class="sidebar-session locked">
+      <div class="sidebar-session-num">Session 25</div>
+      <div class="sidebar-session-title" style="opacity:0.5;">Calculus — Differentiation 🔒</div>
+    </div>
+    <div style="padding:1.25rem;background:rgba(216,27,138,0.05);margin:0.75rem;border-radius:var(--radius);border:1px solid rgba(216,27,138,0.2);text-align:center;font-size:0.82rem;">
+      <div style="font-weight:700;margin-bottom:0.4rem;">🔒 More sessions locked</div>
+      <div style="color:var(--text-muted);margin-bottom:0.75rem;">Subscribe to unlock all 32 sessions + notes + exercises</div>
+      <a href="subscriptions.html" class="btn btn-primary btn-sm">Subscribe Now</a>
+    </div>
+  </aside>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

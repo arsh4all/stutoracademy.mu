@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — StutorAcademy.mu</title>
+  <meta name="description" content="Browse all courses by grade level. O-Level, A-Level, Grade 8 & 9. Mathematics, Physics, Chemistry, Biology and more." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80'%3E%3Ctext x='10' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%231a237e'%3EStutor%3C/text%3E%3Ctext x='118' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%23D81B8A'%3EAcademy%3C/text%3E%3C/svg%3E" alt="StutorAcademy" />
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link active">Courses</a>
+        <a href="subscriptions.html" class="nav-link">Subscriptions</a>
+        <a href="announcements.html" class="nav-link">Announcements</a>
+        <a href="how-to.html" class="nav-link">How To</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle">🌙</button>
+        <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class="mobile-nav-link">🏠 Home</a>
+  <a href="courses.html" class="mobile-nav-link">📚 Courses</a>
+  <a href="subscriptions.html" class="mobile-nav-link">💳 Subscriptions</a>
+  <a href="announcements.html" class="mobile-nav-link">📢 Announcements</a>
+  <a href="how-to.html" class="mobile-nav-link">❓ How To</a>
+  <a href="about.html" class="mobile-nav-link">ℹ️ About</a>
+  <a href="contact.html" class="mobile-nav-link">📞 Contact</a>
+  <div class="mobile-menu-actions">
+    <a href="login.html" class="btn btn-outline">Sign In</a>
+    <a href="register.html" class="btn btn-primary">Get Started</a>
+  </div>
+</div>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <div class="container">
+    <div class="page-header-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Courses</span>
+      </div>
+      <h1>Browse All Courses</h1>
+      <p>Expert-crafted video lessons, notes and exercises for every subject and grade level.</p>
+    </div>
+  </div>
+</div>
+
+<!-- COURSES SECTION -->
+<section class="section">
+  <div class="container">
+
+    <!-- Grade Filter -->
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-tab active" data-filter="all">All Grades</button>
+      <button class="filter-tab" data-filter="grade8">Grade 8</button>
+      <button class="filter-tab" data-filter="grade9">Grade 9 (NCE)</button>
+      <button class="filter-tab" data-filter="olevel">O-Level (Gr. 10–11)</button>
+      <button class="filter-tab" data-filter="alevel">A-Level (Gr. 12–13)</button>
+    </div>
+
+    <!-- Course Grid -->
+    <div class="course-catalog" id="courseGrid">
+
+      <!-- Grade 8 Courses -->
+      <a href="lesson.html" class="course-card" data-grade="grade8">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#1a237e,#3949ab);">📐</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">Grade 8</span>
+          <div class="course-title">Mathematics</div>
+          <div class="course-meta">
+            <span>📹 18 Sessions</span>
+            <span>⏱ ~36 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-pink">Foundation</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="grade8">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#00695c,#00897b);">⚗️</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">Grade 8</span>
+          <div class="course-title">Chemistry</div>
+          <div class="course-meta">
+            <span>📹 14 Sessions</span>
+            <span>⏱ ~28 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-pink">Foundation</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="grade8">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#2e7d32,#43a047);">🌿</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">Grade 8</span>
+          <div class="course-title">Biology</div>
+          <div class="course-meta">
+            <span>📹 12 Sessions</span>
+            <span>⏱ ~24 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-pink">Foundation</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+
+      <!-- Grade 9 Courses -->
+      <a href="lesson.html" class="course-card" data-grade="grade9">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#1a237e,#3949ab);">📐</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">Grade 9 (NCE)</span>
+          <div class="course-title">Mathematics</div>
+          <div class="course-meta">
+            <span>📹 22 Sessions</span>
+            <span>⏱ ~44 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-blue">NCE</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="grade9">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#4527a0,#7b1fa2);">⚛️</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">Grade 9 (NCE)</span>
+          <div class="course-title">Physics</div>
+          <div class="course-meta">
+            <span>📹 18 Sessions</span>
+            <span>⏱ ~36 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-blue">NCE</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="grade9">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#e65100,#f57c00);">📊</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">Grade 9 (NCE)</span>
+          <div class="course-title">Accounting</div>
+          <div class="course-meta">
+            <span>📹 16 Sessions</span>
+            <span>⏱ ~32 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-blue">NCE</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+
+      <!-- O-Level Courses -->
+      <a href="lesson.html" class="course-card" data-grade="olevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#1a237e,#3949ab);">📐</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">O-Level</span>
+          <div class="course-title">Mathematics (9709 / 4024)</div>
+          <div class="course-meta">
+            <span>📹 32 Sessions</span>
+            <span>⏱ ~64 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-green">Cambridge</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="olevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#4527a0,#7b1fa2);">⚛️</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">O-Level</span>
+          <div class="course-title">Physics (5054)</div>
+          <div class="course-meta">
+            <span>📹 28 Sessions</span>
+            <span>⏱ ~56 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-green">Cambridge</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="olevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#00695c,#00897b);">⚗️</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">O-Level</span>
+          <div class="course-title">Chemistry (5070)</div>
+          <div class="course-meta">
+            <span>📹 30 Sessions</span>
+            <span>⏱ ~60 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-green">Cambridge</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="olevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#2e7d32,#43a047);">🌿</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">O-Level</span>
+          <div class="course-title">Biology (5090)</div>
+          <div class="course-meta">
+            <span>📹 26 Sessions</span>
+            <span>⏱ ~52 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-green">Cambridge</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="olevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#e65100,#f57c00);">📊</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">O-Level</span>
+          <div class="course-title">Accounting (7707)</div>
+          <div class="course-meta">
+            <span>📹 24 Sessions</span>
+            <span>⏱ ~48 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-green">Cambridge</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="olevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#880e4f,#c2185b);">📈</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">O-Level</span>
+          <div class="course-title">Economics (2281)</div>
+          <div class="course-meta">
+            <span>📹 22 Sessions</span>
+            <span>⏱ ~44 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-green">Cambridge</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+
+      <!-- A-Level Courses -->
+      <a href="lesson.html" class="course-card" data-grade="alevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#1a237e,#3949ab);">📐</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">A-Level</span>
+          <div class="course-title">Mathematics (9709)</div>
+          <div class="course-meta">
+            <span>📹 40 Sessions</span>
+            <span>⏱ ~80 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-yellow">A-Level</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="alevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#4527a0,#7b1fa2);">⚛️</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">A-Level</span>
+          <div class="course-title">Physics (9702)</div>
+          <div class="course-meta">
+            <span>📹 36 Sessions</span>
+            <span>⏱ ~72 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-yellow">A-Level</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="alevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#00695c,#00897b);">⚗️</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">A-Level</span>
+          <div class="course-title">Chemistry (9701)</div>
+          <div class="course-meta">
+            <span>📹 38 Sessions</span>
+            <span>⏱ ~76 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-yellow">A-Level</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="alevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#2e7d32,#43a047);">🌿</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">A-Level</span>
+          <div class="course-title">Biology (9700)</div>
+          <div class="course-meta">
+            <span>📹 34 Sessions</span>
+            <span>⏱ ~68 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-yellow">A-Level</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+      <a href="lesson.html" class="course-card" data-grade="alevel">
+        <div class="course-card-banner" style="background:linear-gradient(135deg,#37474f,#546e7a);">🌍</div>
+        <div class="course-card-body">
+          <span class="course-grade-tag">A-Level</span>
+          <div class="course-title">General Paper (8001)</div>
+          <div class="course-meta">
+            <span>📹 20 Sessions</span>
+            <span>⏱ ~40 hrs</span>
+          </div>
+        </div>
+        <div class="course-card-footer">
+          <span class="badge badge-yellow">A-Level</span>
+          <span class="lock-icon">🔒</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- Subscription CTA -->
+    <div style="text-align:center; margin-top:3rem; padding:2.5rem; background:var(--bg-card); border-radius:var(--radius-lg); border:1px solid var(--border);">
+      <div style="font-size:2.5rem; margin-bottom:1rem;">🔒</div>
+      <h3 style="margin-bottom:0.5rem;">Access All Courses with a Subscription</h3>
+      <p style="color:var(--text-muted); margin-bottom:1.5rem; font-size:0.9rem;">Subscribe to your grade level and unlock all subjects, all sessions, all notes and exercises.</p>
+      <a href="subscriptions.html" class="btn btn-primary btn-lg">View Subscription Plans</a>
+    </div>
+  </div>
+</section>
+
+<!-- SUBJECT OVERVIEW SECTION -->
+<section class="section" style="background:var(--bg-secondary);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">What's Included</div>
+      <h2 class="section-title">Inside Every Course</h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;">
+      <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.75rem;border:1px solid var(--border);text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🎬</div>
+        <div style="font-weight:700;margin-bottom:0.4rem;">Video Lessons</div>
+        <div style="font-size:0.85rem;color:var(--text-secondary);">Full chapter explanations by expert tutors, recorded in HD.</div>
+      </div>
+      <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.75rem;border:1px solid var(--border);text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">📝</div>
+        <div style="font-weight:700;margin-bottom:0.4rem;">Notes & Theory</div>
+        <div style="font-size:0.85rem;color:var(--text-secondary);">Downloadable PDF notes summarising every chapter.</div>
+      </div>
+      <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.75rem;border:1px solid var(--border);text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">✏️</div>
+        <div style="font-weight:700;margin-bottom:0.4rem;">Exercises</div>
+        <div style="font-size:0.85rem;color:var(--text-secondary);">Practice questions with full worked correction files.</div>
+      </div>
+      <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.75rem;border:1px solid var(--border);text-align:center;">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">📋</div>
+        <div style="font-weight:700;margin-bottom:0.4rem;">Past Papers</div>
+        <div style="font-size:0.85rem;color:var(--text-secondary);">Past paper discussions with marking scheme breakdowns.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-text">Stutor<span>Academy</span>.mu</div>
+        </div>
+        <p class="footer-tagline">Learn Today, Lead Tomorrow.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn">f</a>
+          <a href="#" class="social-btn">📸</a>
+          <a href="#" class="social-btn">▶</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-section-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="courses.html" class="footer-link">Courses</a>
+          <a href="subscriptions.html" class="footer-link">Subscriptions</a>
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-section-title">Grades</div>
+        <div class="footer-links">
+          <a href="courses.html?grade=grade8" class="footer-link">Grade 8</a>
+          <a href="courses.html?grade=grade9" class="footer-link">Grade 9 (NCE)</a>
+          <a href="courses.html?grade=olevel" class="footer-link">O-Level</a>
+          <a href="courses.html?grade=alevel" class="footer-link">A-Level</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-section-title">Contact</div>
+        <div class="footer-contact-item"><span class="icon">📍</span><span>Moka, Mauritius</span></div>
+        <div class="footer-contact-item"><span class="icon">📞</span><span>+230 5XXX XXXX</span></div>
+        <div class="footer-contact-item"><span class="icon">✉️</span><span>info@stutoracademy.mu</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 StutorAcademy.mu — All Rights Reserved</span>
+      <div class="footer-dots">
+        <span class="footer-dot red"></span>
+        <span class="footer-dot yellow"></span>
+        <span class="footer-dot green"></span>
+        <span class="footer-dot blue"></span>
+        <span class="footer-dot pink"></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" class="toast"></div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
