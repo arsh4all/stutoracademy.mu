@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -13,14 +13,14 @@
   <div class="container">
     <div class="navbar-inner">
       <a href="index.html" class="nav-logo">
-        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80'%3E%3Ctext x='10' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%231a237e'%3EStutor%3C/text%3E%3Ctext x='118' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%23D81B8A'%3EAcademy%3C/text%3E%3C/svg%3E" alt="StutorAcademy" />
+        <img src="assets/images/logo.svg" alt="StutorAcademy" height="44" />
       </a>
       <div style="flex:1;padding:0 1rem;overflow:hidden;">
         <div style="font-size:0.82rem;color:var(--text-muted);">O-Level Mathematics</div>
         <div style="font-size:0.92rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Session 12 — Quadratic Equations</div>
       </div>
       <div class="nav-actions">
-        <button class="theme-toggle">🌙</button>
+        
         <a href="dashboard.html" class="btn btn-outline btn-sm">← Dashboard</a>
       </div>
     </div>
@@ -103,6 +103,16 @@
         x = (−b ± √(b² − 4ac)) / 2a
       </div>
 
+      <h4>3b. Completing the Square — Method</h4>
+      <p>To solve ax² + bx + c = 0 by completing the square:</p>
+      <div style="background:var(--bg-secondary);border-radius:var(--radius);padding:1rem 1.25rem;margin:0.75rem 0;line-height:2.1;border-left:4px solid var(--accent-blue);">
+        <strong>Step 1:</strong> Divide through by <em>a</em> to make the leading coefficient 1.<br/>
+        <strong>Step 2:</strong> Move the constant term to the right side.<br/>
+        <strong>Step 3:</strong> Add (b/2a)² to both sides to complete the square.<br/>
+        <strong>Step 4:</strong> Write left side as a perfect square: (x + b/2a)²<br/>
+        <strong>Step 5:</strong> Take the square root of both sides and solve for x.
+      </div>
+
       <h4>4. The Discriminant</h4>
       <p>The discriminant <strong>Δ = b² − 4ac</strong> tells us about the nature of roots:</p>
       <div style="display:flex;flex-direction:column;gap:0.5rem;margin:0.75rem 0;">
@@ -175,6 +185,17 @@
         <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--border);border-left:4px solid var(--accent-green);">
           <div style="font-weight:700;margin-bottom:0.75rem;">Question 2 — Solution</div>
           <p style="font-size:0.9rem;color:var(--text-secondary);">Δ = (2)² − 4(3)(5) = 4 − 60 = <strong>−56</strong><br/>Since Δ &lt; 0, the equation has <span style="color:var(--accent-red);font-weight:700;">no real roots</span>.</p>
+        </div>
+        <div style="background:var(--bg-card);border-radius:var(--radius);padding:1.25rem;border:1px solid var(--border);border-left:4px solid var(--accent-green);">
+          <div style="font-weight:700;margin-bottom:0.75rem;">Question 3 — Solution</div>
+          <p style="font-size:0.9rem;color:var(--text-secondary);line-height:1.9;">
+            x² + 6x − 7 = 0<br/>
+            x² + 6x = 7 &nbsp;&nbsp;<em>(move constant)</em><br/>
+            x² + 6x + 9 = 7 + 9 &nbsp;&nbsp;<em>(add (6/2)² = 9 to both sides)</em><br/>
+            (x + 3)² = 16<br/>
+            x + 3 = ±4<br/>
+            ∴ <span style="color:var(--primary);font-weight:700;">x = 1 &nbsp; or &nbsp; x = −7</span>
+          </p>
         </div>
       </div>
     </div>

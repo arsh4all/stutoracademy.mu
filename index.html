@@ -15,7 +15,7 @@
   <div class="container">
     <div class="navbar-inner">
       <a href="index.html" class="nav-logo">
-        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80'%3E%3Ctext x='10' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%231a237e'%3EStutor%3C/text%3E%3Ctext x='118' y='55' font-family='Poppins,sans-serif' font-weight='900' font-size='38' fill='%23D81B8A'%3EAcademy%3C/text%3E%3C/svg%3E" alt="StutorAcademy" />
+        <img src="assets/images/logo.svg" alt="StutorAcademy" height="44" />
       </a>
       <div class="nav-links">
         <a href="index.html" class="nav-link active">Home</a>
@@ -27,7 +27,6 @@
         <a href="contact.html" class="nav-link">Contact</a>
       </div>
       <div class="nav-actions">
-        <button class="theme-toggle" title="Toggle dark mode">🌙</button>
         <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
         <a href="register.html" class="btn btn-primary btn-sm">Get Started</a>
       </div>
@@ -154,28 +153,52 @@
     </div>
     <div class="grades-grid">
       <a href="courses.html?grade=grade8" class="grade-card">
-        <div class="grade-icon pink">📗</div>
-        <div class="grade-title">Grade 8</div>
-        <div class="grade-subtitle">Foundation Level</div>
-        <div class="grade-subjects-count">6 Subjects Available</div>
+        <div class="grade-card-img">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=400&h=220&q=80" alt="Grade 8 students in classroom" loading="lazy" />
+          <div class="grade-card-img-overlay"></div>
+          <span class="grade-card-badge">Foundation</span>
+        </div>
+        <div class="grade-card-body">
+          <div class="grade-title">Grade 8</div>
+          <div class="grade-subtitle">Foundation Level</div>
+          <div class="grade-subjects-count">📚 6 Subjects Available</div>
+        </div>
       </a>
       <a href="courses.html?grade=grade9" class="grade-card">
-        <div class="grade-icon blue">📘</div>
-        <div class="grade-title">Grade 9 (NCE)</div>
-        <div class="grade-subtitle">NCE Preparation</div>
-        <div class="grade-subjects-count">7 Subjects Available</div>
+        <div class="grade-card-img">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=400&h=220&q=80" alt="Grade 9 students studying" loading="lazy" />
+          <div class="grade-card-img-overlay"></div>
+          <span class="grade-card-badge">NCE</span>
+        </div>
+        <div class="grade-card-body">
+          <div class="grade-title">Grade 9 (NCE)</div>
+          <div class="grade-subtitle">NCE Preparation</div>
+          <div class="grade-subjects-count">📚 7 Subjects Available</div>
+        </div>
       </a>
       <a href="courses.html?grade=olevel" class="grade-card">
-        <div class="grade-icon green">📙</div>
-        <div class="grade-title">O-Level (Gr. 10–11)</div>
-        <div class="grade-subtitle">Cambridge O-Level</div>
-        <div class="grade-subjects-count">9 Subjects Available</div>
+        <div class="grade-card-img">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=400&h=220&q=80" alt="O-Level Cambridge exam preparation" loading="lazy" />
+          <div class="grade-card-img-overlay"></div>
+          <span class="grade-card-badge">O-Level</span>
+        </div>
+        <div class="grade-card-body">
+          <div class="grade-title">O-Level (Gr. 10–11)</div>
+          <div class="grade-subtitle">Cambridge O-Level</div>
+          <div class="grade-subjects-count">📚 9 Subjects Available</div>
+        </div>
       </a>
       <a href="courses.html?grade=alevel" class="grade-card">
-        <div class="grade-icon purple">📕</div>
-        <div class="grade-title">A-Level (Gr. 12–13)</div>
-        <div class="grade-subtitle">Cambridge A-Level</div>
-        <div class="grade-subjects-count">7 Subjects Available</div>
+        <div class="grade-card-img">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=400&h=220&q=80" alt="A-Level advanced studies" loading="lazy" />
+          <div class="grade-card-img-overlay"></div>
+          <span class="grade-card-badge">A-Level</span>
+        </div>
+        <div class="grade-card-body">
+          <div class="grade-title">A-Level (Gr. 12–13)</div>
+          <div class="grade-subtitle">Cambridge A-Level</div>
+          <div class="grade-subjects-count">📚 7 Subjects Available</div>
+        </div>
       </a>
     </div>
   </div>
@@ -190,85 +213,112 @@
       <p class="section-subtitle">Complete curriculum coverage with structured sessions, video lessons and past paper analysis.</p>
     </div>
     <div class="subjects-grid">
-      <a href="courses.html?subject=maths" class="subject-card math">
-        <div class="subject-icon">📐</div>
-        <div class="subject-title">Mathematics</div>
-        <div class="subject-desc">Pure & Applied Maths (9709, 4024)</div>
-        <div class="subject-meta">
-          <span class="subject-sessions">30+ Sessions</span>
-          <span>→</span>
+      <a href="courses.html?subject=maths" class="subject-card math" style="background-image:url('https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=600&h=400&q=80');">
+        <div class="subject-card-overlay"></div>
+        <div class="subject-card-content">
+          <div class="subject-icon">📐</div>
+          <div class="subject-title">Mathematics</div>
+          <div class="subject-desc">Pure & Applied Maths (9709, 4024)</div>
+          <div class="subject-meta">
+            <span class="subject-sessions">30+ Sessions</span>
+            <span>→</span>
+          </div>
         </div>
       </a>
-      <a href="courses.html?subject=physics" class="subject-card physics">
-        <div class="subject-icon">⚛️</div>
-        <div class="subject-title">Physics</div>
-        <div class="subject-desc">Cambridge 9702 syllabus covered</div>
-        <div class="subject-meta">
-          <span class="subject-sessions">28+ Sessions</span>
-          <span>→</span>
+      <a href="courses.html?subject=physics" class="subject-card physics" style="background-image:url('https://images.unsplash.com/photo-1516116216624-53e697fedbea?auto=format&fit=crop&w=600&h=400&q=80');">
+        <div class="subject-card-overlay"></div>
+        <div class="subject-card-content">
+          <div class="subject-icon">⚛️</div>
+          <div class="subject-title">Physics</div>
+          <div class="subject-desc">Cambridge 9702 syllabus covered</div>
+          <div class="subject-meta">
+            <span class="subject-sessions">28+ Sessions</span>
+            <span>→</span>
+          </div>
         </div>
       </a>
-      <a href="courses.html?subject=chemistry" class="subject-card chemistry">
-        <div class="subject-icon">⚗️</div>
-        <div class="subject-title">Chemistry</div>
-        <div class="subject-desc">Organic, Inorganic & Physical</div>
-        <div class="subject-meta">
-          <span class="subject-sessions">32+ Sessions</span>
-          <span>→</span>
+      <a href="courses.html?subject=chemistry" class="subject-card chemistry" style="background-image:url('https://images.unsplash.com/photo-1628863353691-0071c8c1874c?auto=format&fit=crop&w=600&h=400&q=80');">
+        <div class="subject-card-overlay"></div>
+        <div class="subject-card-content">
+          <div class="subject-icon">⚗️</div>
+          <div class="subject-title">Chemistry</div>
+          <div class="subject-desc">Organic, Inorganic & Physical</div>
+          <div class="subject-meta">
+            <span class="subject-sessions">32+ Sessions</span>
+            <span>→</span>
+          </div>
         </div>
       </a>
-      <a href="courses.html?subject=biology" class="subject-card biology">
-        <div class="subject-icon">🌿</div>
-        <div class="subject-title">Biology</div>
-        <div class="subject-desc">Cambridge 9700 — full coverage</div>
-        <div class="subject-meta">
-          <span class="subject-sessions">26+ Sessions</span>
-          <span>→</span>
+      <a href="courses.html?subject=biology" class="subject-card biology" style="background-image:url('https://images.unsplash.com/photo-1559757148-5c350d0d3c56?auto=format&fit=crop&w=600&h=400&q=80');">
+        <div class="subject-card-overlay"></div>
+        <div class="subject-card-content">
+          <div class="subject-icon">🌿</div>
+          <div class="subject-title">Biology</div>
+          <div class="subject-desc">Cambridge 9700 — full coverage</div>
+          <div class="subject-meta">
+            <span class="subject-sessions">26+ Sessions</span>
+            <span>→</span>
+          </div>
         </div>
       </a>
-      <a href="courses.html?subject=accounting" class="subject-card accounting">
-        <div class="subject-icon">📊</div>
-        <div class="subject-title">Accounting</div>
-        <div class="subject-desc">Financial & Management Accounting</div>
-        <div class="subject-meta">
-          <span class="subject-sessions">24+ Sessions</span>
-          <span>→</span>
+      <a href="courses.html?subject=accounting" class="subject-card accounting" style="background-image:url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=600&h=400&q=80');">
+        <div class="subject-card-overlay"></div>
+        <div class="subject-card-content">
+          <div class="subject-icon">📊</div>
+          <div class="subject-title">Accounting</div>
+          <div class="subject-desc">Financial & Management Accounting</div>
+          <div class="subject-meta">
+            <span class="subject-sessions">24+ Sessions</span>
+            <span>→</span>
+          </div>
         </div>
       </a>
-      <a href="courses.html?subject=economics" class="subject-card economics">
-        <div class="subject-icon">📈</div>
-        <div class="subject-title">Economics</div>
-        <div class="subject-desc">Micro & Macroeconomics</div>
-        <div class="subject-meta">
-          <span class="subject-sessions">22+ Sessions</span>
-          <span>→</span>
+      <a href="courses.html?subject=economics" class="subject-card economics" style="background-image:url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=600&h=400&q=80');">
+        <div class="subject-card-overlay"></div>
+        <div class="subject-card-content">
+          <div class="subject-icon">📈</div>
+          <div class="subject-title">Economics</div>
+          <div class="subject-desc">Micro & Macroeconomics</div>
+          <div class="subject-meta">
+            <span class="subject-sessions">22+ Sessions</span>
+            <span>→</span>
+          </div>
         </div>
       </a>
-      <a href="courses.html?subject=english" class="subject-card english">
-        <div class="subject-icon">📝</div>
-        <div class="subject-title">English</div>
-        <div class="subject-desc">Language & Literature skills</div>
-        <div class="subject-meta">
-          <span class="subject-sessions">20+ Sessions</span>
-          <span>→</span>
+      <a href="courses.html?subject=english" class="subject-card english" style="background-image:url('https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=600&h=400&q=80');">
+        <div class="subject-card-overlay"></div>
+        <div class="subject-card-content">
+          <div class="subject-icon">📝</div>
+          <div class="subject-title">English</div>
+          <div class="subject-desc">Language & Literature skills</div>
+          <div class="subject-meta">
+            <span class="subject-sessions">20+ Sessions</span>
+            <span>→</span>
+          </div>
         </div>
       </a>
-      <a href="courses.html?subject=french" class="subject-card french">
-        <div class="subject-icon">🇫🇷</div>
-        <div class="subject-title">French</div>
-        <div class="subject-desc">Language, grammar & oral prep</div>
-        <div class="subject-meta">
-          <span class="subject-sessions">18+ Sessions</span>
-          <span>→</span>
+      <a href="courses.html?subject=french" class="subject-card french" style="background-image:url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=600&h=400&q=80');">
+        <div class="subject-card-overlay"></div>
+        <div class="subject-card-content">
+          <div class="subject-icon">🇫🇷</div>
+          <div class="subject-title">French</div>
+          <div class="subject-desc">Language, grammar & oral prep</div>
+          <div class="subject-meta">
+            <span class="subject-sessions">18+ Sessions</span>
+            <span>→</span>
+          </div>
         </div>
       </a>
-      <a href="courses.html?subject=gp" class="subject-card general">
-        <div class="subject-icon">🌍</div>
-        <div class="subject-title">General Paper</div>
-        <div class="subject-desc">Critical thinking & essay writing</div>
-        <div class="subject-meta">
-          <span class="subject-sessions">16+ Sessions</span>
-          <span>→</span>
+      <a href="courses.html?subject=gp" class="subject-card general" style="background-image:url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&h=400&q=80');">
+        <div class="subject-card-overlay"></div>
+        <div class="subject-card-content">
+          <div class="subject-icon">🌍</div>
+          <div class="subject-title">General Paper</div>
+          <div class="subject-desc">Critical thinking & essay writing</div>
+          <div class="subject-meta">
+            <span class="subject-sessions">16+ Sessions</span>
+            <span>→</span>
+          </div>
         </div>
       </a>
     </div>
@@ -337,9 +387,9 @@
         <div class="feature-desc">Detailed past paper discussions and model answers for Cambridge exams dating back years.</div>
       </div>
       <div class="feature-card">
-        <div class="feature-icon purple">🌙</div>
-        <div class="feature-title">Night Mode</div>
-        <div class="feature-desc">Easy on the eyes with our dark theme — study late without straining your vision.</div>
+        <div class="feature-icon purple">🏆</div>
+        <div class="feature-title">Exam-Focused Content</div>
+        <div class="feature-desc">Every session is structured around Cambridge exam objectives — so you study exactly what you need to score top grades.</div>
       </div>
       <div class="feature-card">
         <div class="feature-icon red">📱</div>

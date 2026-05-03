@@ -2,29 +2,6 @@
    StutorAcademy.mu - Main JavaScript
    ========================================= */
 
-// ── Theme Management ──
-const themeToggle = document.querySelectorAll('.theme-toggle');
-const savedTheme = localStorage.getItem('stutor-theme') || 'light';
-document.documentElement.setAttribute('data-theme', savedTheme);
-updateThemeIcons(savedTheme);
-
-function updateThemeIcons(theme) {
-  themeToggle.forEach(btn => {
-    btn.textContent = theme === 'dark' ? '☀️' : '🌙';
-    btn.title = theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode';
-  });
-}
-
-themeToggle.forEach(btn => {
-  btn.addEventListener('click', () => {
-    const current = document.documentElement.getAttribute('data-theme');
-    const next = current === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('stutor-theme', next);
-    updateThemeIcons(next);
-  });
-});
-
 // ── Navbar Scroll Effect ──
 const navbar = document.querySelector('.navbar');
 if (navbar) {
